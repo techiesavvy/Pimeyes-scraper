@@ -1,2 +1,5 @@
 selenium
 selenium-wire
+# selenium-wire's bundled mitmproxy imports blinker._saferef, which was
+# removed in blinker 1.8. Pin to keep proxy mode importable.
+blinker<1.8
